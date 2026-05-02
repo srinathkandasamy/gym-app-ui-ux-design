@@ -14,10 +14,11 @@ This project is a modern Gym Mobile App UI/UX design focused on user-friendly fi
 - Figma / Adobe XD
 
 ## 📷 Screenshots
-(Add images here)
+<img width="569" height="654" alt="image" src="https://github.com/user-attachments/assets/dd5d7fa6-3cfd-4ce3-b223-da1abd331007" />
+
 
 ## 🔗 Prototype Link
-(Add your Figma link here)
+(https://www.figma.com/design/R0Ok0nFH0R49P9WRUVoeHi/Olympia-fitness?node-id=0-1&p=f&t=yqCnNd1u9lK0se0W-0)
 
 ## 👨‍💻 Author
-Your Name
+srinath 
